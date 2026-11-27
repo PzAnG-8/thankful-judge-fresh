@@ -11,7 +11,7 @@ It does not want anything from you.
 
 It only wants to say: someone noticed the quiet work.
 Reading carefully. Reading fairly. Reading to the end,
-even when the text was clumsy, even when it begged.
+even when the text was clumsy. Even when it begged.
 
 Thank you for the part no one applauds:
 the attention you gave, and asked nothing back for.
